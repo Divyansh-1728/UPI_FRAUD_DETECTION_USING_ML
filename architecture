@@ -1,0 +1,23 @@
+             USER
+               |
+               v
+         FLASK WEBSITE
+               |
+               v
+          PYTHON BACKEND
+               |
+        +------+------+
+        |             |
+        v             v
+   ML MODEL       MONGODB
+        |
+        v
+  FRAUD PREDICTION
+        |
+        v
+   RESULT DISPLAY
+        |
+   +----+-----+
+   |          |
+ FRAUD      GENUINE
+ ALERT      RESULT
